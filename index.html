@@ -6,12 +6,14 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Micro+5&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="./images/favicon.jpg">
 
 
         <title>Rjley</title>
         <style type="text/css">
             html {
                 font-size: 125%;
+                scroll-behavior: smooth;
             }
 
             ::selection {
@@ -53,6 +55,7 @@
             a {
                 color: #6a6ad4;
                 text-decoration: underline;
+                cursor: pointer;
             }
 
             a:visited {
@@ -62,6 +65,7 @@
             body > footer {
                 color: #535373;
                 font-size: 1.125rem;
+                padding-bottom: 5rem;
             }
 
             .game-embed {
@@ -100,6 +104,53 @@
                 padding: 0 20px;
             }
 
+            .toc-list {
+                position: sticky;
+                top: 10px;
+                background-color: #1a1a24;
+                background-color: #0e0e12;
+                margin: 0;
+                display: flex;
+                justify-content: space-around;
+                padding: 0;
+                list-style-type: none;
+                /* filter: drop-shadow(5px 5px 3px #000); */
+                border-radius: 0.5rem;
+                z-index: 1;
+            }
+            
+            #back-to-top-container {
+                position: sticky;
+                top: 90%;
+                display: flex;
+                justify-content: center;
+            }
+
+            #back-to-top {
+                font: inherit;
+                line-height: 1;
+                background-color: #535373;
+                outline: none;
+                border: none;
+                color: #e6e6ec;
+                padding: 0.35rem 1rem;
+                border-radius: 0.5rem;
+                filter: drop-shadow(3px 3px 6px #0e0e12);
+                text-decoration: none;
+                cursor: pointer;
+                display: none;
+            }
+
+            #group-projects, #solo-games, #art-music {
+                scroll-margin-top: 3rem;
+                margin-top: 0;
+            }
+
+            #solo-games, #art-music {
+                margin-top: 1.5rem;
+            }
+
+
             @media (width < 700px) {
                 .game-embed {
                     flex-flow: column;
@@ -112,28 +163,81 @@
                 h1, h2, h3, p, footer {
                     text-align: center;
                 }
+
+                #back-to-top {
+                    display: inline-block;
+                }
+
+                .toc-list {
+                    position: static;
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                #group-projects, #solo-games, #art-music {
+                    scroll-margin-top: 0rem;
+                }
+
+                #solo-games, #art-music {
+                    scroll-margin-top: 0rem;
+                    margin-top: 3rem;
+                }
             }
 
+            #profile {
+                display: flex;
+                align-items: center;
+            }
+
+            img {
+                display: block;
+                max-width: 100%;
+                height: auto;
+            }
+
+            #profile img {
+                margin-right: 1rem;
+            }
         </style>
     </head>
     <body>
+        <!-- images are 315x250-->
         <header>
-            <h1>
-                Rjley
-            </h1>
+            <div id="profile">
+                <img src="./images/favicon.jpg" width=64 height=64></img>
+                <h1 id="top">
+                    Rjley
+                </h1>
+            </div>
             <p class="tagline"> Game Designer &middot; rileylyman@gmail.com &middot; <a href="https://rjley.itch.io">rjley.itch.io</a> </p>
         </header>
 
-        <h2>
+        <ul class="toc-list">
+            <li> <a href="#top"> About </a>
+            <li> <a href="#group-projects"> Group Projects </a>
+            <li> <a href="#solo-games"> Solo Games </a>
+            <li> <a href="#art-music"> Art and Music </a>
+        </ul>
+
+        <h2 id="about">
             About
         </h2>
         <p>
-            Hi! I'm Riley. I'm a Game Design MFA at the NYU Game Center. I make all sorts of small games and love messing around with art, music, writing, and programming.
+            Hi! I'm Riley. I'm a Game Design MFA at the NYU Game Center. Ever since middle and high school, I've had a passion for dreaming up new worlds. Today, I carry that passion on through the creation of all sorts of games,  whether they be small vignettes or more complex narratives. 
+            <br><br>
+            I got my start on the technical end of the spectrum, but these days, I've been working hard to expand my skills into all specialities in games. Below, you'll find a selection of my projects that speak to my abilities in design, programming, art, sound, narrative, and more! Thanks for checking out my page!
         </p>
 
-        <h2>
-            Selected Games
+        <div id="back-to-top-container">
+            <a id="back-to-top" href="#top">
+                Back to Top
+            </a>
+        </div>
+
+        <h2 id="group-projects">
+            Group Projects 
         </h2>
+
         <div class="game-embed">
             <iframe frameborder="0" src="https://itch.io/embed/4164806?bg_color=1a1a24&amp;fg_color=c1c1d2&amp;link_color=6a6ad4&amp;border_color=1a1a24" width="208" height="167"> </iframe>
             <div class="left"> 
@@ -155,9 +259,14 @@
             <div class="left"> 
                 <h3> Dungeons @ Work </h3>
                 <p> Fight your way up the corporate ladder in this deck-building roguelite. </p>
-                <footer> Top 2% <a href="https://itch.io/jam/gmtk-jam-2026/rate/4822026">GMTK Game Jam 2026</a>. Programmer, Designer. </footer>
+                <footer> Top 2% <a href="https://itch.io/jam/gmtk-jam-2026/rate/4822026">GMTK Game Jam 2026</a>.<br> Programmer, Designer. </footer>
             </div>
         </div>
+
+        <h2 id="solo-games">
+            Solo Games 
+        </h2>
+
         <div class="game-embed">
             <iframe frameborder="0" src="https://itch.io/embed/4995963?bg_color=1a1a24&amp;fg_color=c1c1d2&amp;link_color=6a6ad4&amp;border_color=1a1a24" width="208" height="167"> </iframe>
             <div class="left"> 
@@ -199,6 +308,9 @@
             </div>
         </div>
 
+        <h2 id="art-music">
+            Art and Music 
+        </h2>
 
         <footer>
             I use no AI whatsoever in my creative process.
