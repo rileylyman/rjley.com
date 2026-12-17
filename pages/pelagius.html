@@ -65,16 +65,39 @@
                 border-radius: 8px;
             }
 
+            a {
+                position: relative;
+            }
+
+            label {
+                position: absolute;
+                top:-10px;
+                left: -50px;
+                transform: rotate(-30deg);
+                z-index: 1;
+                text-align: center;
+                width: 100px;
+                background-color: #6a6ad4;
+                color: #e6e6ec;
+                padding: 0.25rem 0.5rem;
+                border-radius: 1.5rem;
+                font-size: 0.9rem;
+                font-family: "VT323";
+            }
+
             #gallery {
                 display: grid;
                 grid-template-columns: auto auto;
                 place-content: center;
                 gap: 10px;
+                margin: 0;
             }
 
             #gallery img {
-                height: 165px;
-                width: auto;
+                height: 333px;
+                width: 420px;
+                object-fit: cover;
+                image-rendering: smooth;
             }
 
             #top-container-container {
@@ -84,28 +107,34 @@
 
             #top-container {
                 display: inline-grid;
-                grid-template-columns: auto auto;
+                grid-template-columns: 100% 100%;
                 place-items: center;
                 border: 2px dashed #333346;
                 gap: 10px;
                 padding: 1rem;
                 border-radius: 8px;
-            }
-
-            #description {
                 margin-bottom: 10%;
             }
 
+            #description {
+                margin: 0 auto;
+                max-width: calc(420px * 2 + 10px + 2rem);
+            }
+
             #description p {
-                text-align: center;
+                text-align: justify;
                 font-family: "VT323";
                 font-size: 18pt;
             }
 
-            @media (width < 1000px) {
+            @media (width < 800px) {
                 #top-container {
                     grid-template-columns: auto;
                     border: none;
+                }
+
+                #gallery {
+                    grid-template-columns: auto;
                 }
 
                 #description {
@@ -130,24 +159,25 @@
             <p> Unravel a mystery through a security terminal interface. </p>
             <p class="subsub"> 1 week solo prototype. <a href="">Play on itch.io</a> </p>
         </hgroup>
-        <div id="top-container-container">
-            <div id="top-container">
-                <div id="main-gif">
-                    <img width=420 height=333 src="../images/pelagius-smaller.gif" />
-                </div>
-                <div id="gallery"> 
-                    <img width=315 height=250 src="../images/pelagius1.png" />
-                    <img width=315 height=250 src="../images/pelagius2.png" />
-                    <img width=315 height=250 src="../images/pelagius3.png" />
-                    <img width=315 height=250 src="../images/pelagius4.png" />
-                </div>
-            </div>
-        </div>
 
         <div id="description">
             <p>
                 I think that Pelagius is a great example of my creative vision in the form of a solo project. From the beginning, I was committed to setting a strong mood layered with intrigue and a mystery that kept the player hooked, and I will argue that I was successful at both. I was also set on providing an “old-school” terminal interface, which I thought would really aid in the player’s sense of place. While the control scheme is slightly unintuitive, I spent a long time making sure that each UI action could be executed in multiple ways, paying particular attention to my own muscle memory. The result is an experience that, to me, feels complete and intentional. 
             </p>
+        </div>
+        <div id="top-container-container">
+            <div id="top-container">
+                <div id="gallery"> 
+                    <a target="_blank" href="../images/bunny.gif">
+                        <img width=315 height=250 src="../images/heartdance.gif">  
+                            <label> Excuse the blurry gif! </label>
+                        </img>
+                    </a>
+                    <img width=315 height=250 src="../images/heartdance1.png" />
+                    <img width=315 height=250 src="../images/heartdance2.png" />
+                    <img width=315 height=250 src="../images/heartdance3.png" />
+                </div>
+            </div>
         </div>
 
     </body>
