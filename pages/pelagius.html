@@ -18,6 +18,7 @@
             }
 
             #go-back {
+                z-index: 2;
                 font: inherit;
                 position:fixed;
                 border: none;
@@ -96,8 +97,12 @@
             #gallery img {
                 height: 333px;
                 width: 420px;
-                object-fit: stretch;
+                object-fit: cover;
                 image-rendering: smooth;
+            }
+
+            #gallery img.gif {
+                object-fit: fill;
             }
 
             #top-container-container {
@@ -169,13 +174,13 @@
             <div id="top-container">
                 <div id="gallery"> 
                     <a target="_blank" href="../images/bunny.gif">
-                        <img width=315 height=250 src="../images/latefarm.gif">  
+                        <img class="gif" width=315 height=250 src="../images/marshmallows.gif">  
                             <label> Excuse the blurry gif! </label>
                         </img>
                     </a>
-                    <img width=315 height=250 src="../images/latefarm1.png" />
-                    <img width=315 height=250 src="../images/latefarm2.png" />
-                    <img width=315 height=250 src="../images/latefarm3.png" />
+                    <img width=315 height=250 src="../images/marshmallows1.png" />
+                    <img width=315 height=250 src="../images/marshmallows2.png" />
+                    <img width=315 height=250 src="../images/marshmallows3.png" />
                 </div>
             </div>
         </div>
