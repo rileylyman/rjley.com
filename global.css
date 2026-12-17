@@ -20,7 +20,7 @@ body {
     max-width: 1000px;
     line-height: 1.6;
     font-size: 1.5rem;
-    padding: 0 10px;
+    padding: 0 1.5rem;
 }
 
 h1,h2,h3 {
@@ -33,6 +33,13 @@ h3 {
 
 p {
     color: #c1c1d2;
+    font-family: "VT323";
+    font-size: 18pt;
+}
+
+p.tagline {
+    font-family: inherit;
+    font-size: 1.5rem;
 }
 
 .tagline {
@@ -62,21 +69,54 @@ body > footer {
     margin-bottom: 2rem;
 }
 
-.game-embed iframe {
+.game-embed iframe, .game-embed .img-div {
     border: 2px dashed #333346;
     border-radius: 8px;
     padding-bottom: 5px;
 }
 
-.game-embed h3 {
+.game-embed .img-div {
+    padding: 0.75rem;
+    position: relative;
+}
+
+.game-embed .img-div img {
+    width: 180px;
+    min-width: 180px;
+    height: 143px;
+    filter: drop-shadow(2px 4px 5px #000);
+    border-radius: 10px;
+}
+
+.game-embed .img-div a {
+    position: absolute;
+    text-decoration: none;
+    color: #e6e6ec;
+    background-color: #6a6ad4;
+    line-height: 1;
+    padding: 4px 8px;
+    border-radius: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-overflow: clip;
+    width: 50%;
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.game-embed .a-h3 {
     padding-top: 0px;
     margin: 0 0;
+    color: #e6e6ec;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 2rem;
+    line-height: 1.2;
 }
 
 .game-embed p, .game-embed footer {
     color: #8080a4;
     line-height: 1;
-    font-size: 1.5rem;
     margin-top: 0px;
 }
 
@@ -147,8 +187,13 @@ body > footer {
         margin-top: 16px;
     }
 
-    h1, h2, h3, p, footer {
+    h1, h2, h3, p, footer, .a-h3 {
+        display: block;
         text-align: center;
+    }
+    
+    .img-div a {
+        display: none;
     }
 
     #back-to-top {
@@ -184,4 +229,5 @@ img {
 
 #profile img {
     margin-right: 1rem;
+    border-radius: 100%;
 }

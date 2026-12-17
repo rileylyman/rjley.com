@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Micro+5&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Micro+5&family=VT323&display=swap" rel="stylesheet">
         <link rel="icon" type="image/x-icon" href="../images/favicon.jpg">
         <link rel="stylesheet" type="text/css" href="../global.css">
 
@@ -18,9 +18,22 @@
             }
 
             #go-back {
-                position: absolute;
-                top: 15px;
-                left: 25%;
+                font: inherit;
+                position:fixed;
+                border: none;
+                outline: none;
+                cursor: pointer;
+                bottom: 1rem;
+                left: 50%;
+                transform: translateX(-50%);
+                text-decoration: none;
+                color: #e6e6ec;
+                background-color: #6a6ad4;
+                line-height: 1;
+                padding: 4px 16px;
+                border-radius: 8px;
+                font-size: 2rem;
+                text-align: center;
             }
 
             hgroup {
@@ -30,6 +43,11 @@
             hgroup * {
                 text-align: center;
                 margin: 0;
+                font-family: "Micro 5";
+            }
+
+            hgroup p {
+                font-size: 1.5rem;
             }
 
             #main-gif {
@@ -74,8 +92,14 @@
                 border-radius: 8px;
             }
 
+            #description {
+                margin-bottom: 10%;
+            }
+
             #description p {
                 text-align: center;
+                font-family: "VT323";
+                font-size: 18pt;
             }
 
             @media (width < 1000px) {
@@ -98,9 +122,9 @@
     </head>
     <body>
 
-        <a id="go-back" href="../index.html">
-            Home
-        </a>
+        <button id="go-back" onclick="window.history.back()">
+            Back Home
+        </button>
         <hgroup>
             <h1> Pelagius </h1>
             <p> Unravel a mystery through a security terminal interface. </p>
